@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-obsidian: #09040e;
+  --bg-aubergine: #14081f;
+  --bg-plum: #240e38;
+  --amethyst-deep: #6b0f82;
+  --amethyst: #941cb0;
+  --orchid: #ce67e6;
+  --lilac-mist: #f3d6fc;
+  --gold-deep: #b88320;
+  --gold: #e6b74b;
+  --gold-bright: #fae2a2;
+  --pearl: #faf5fd;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-obsidian);
+    color: var(--pearl);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-obsidian);
+    color: var(--pearl);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #09040e;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #6b0f82, #d4a13c);
+    border-radius: 999px;
+  }
+}
+
+/* Whisper-light Adire concentric resist-dye motif echoed from her gown */
+.adire-pattern-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='140' height='140' viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23CE67E6' stroke-opacity='0.042' stroke-width='0.9'%3E%3Ccircle cx='35' cy='35' r='15' stroke-dasharray='3 4'/%3E%3Ccircle cx='35' cy='35' r='7'/%3E%3Ccircle cx='35' cy='35' r='1.8' fill='%23E6B74B' fill-opacity='0.07'/%3E%3Ccircle cx='105' cy='105' r='17' stroke-dasharray='2 5'/%3E%3Ccircle cx='105' cy='105' r='8'/%3E%3Ccircle cx='105' cy='105' r='1.8' fill='%23E6B74B' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Selective velvet glass surface for fine stationery & modals */
+.glass-royal {
+  background: linear-gradient(
+    155deg,
+    rgba(30, 11, 47, 0.72) 0%,
+    rgba(13, 5, 21, 0.86) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(242, 206, 116, 0.16);
+  box-shadow:
+    0 32px 80px -24px rgba(3, 1, 7, 0.9),
+    inset 0 1px 0 rgba(250, 226, 162, 0.12);
+}
+
+.glass-pill {
+  background: rgba(15, 6, 24, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(230, 183, 75, 0.2);
+}
+
+/* Refined editorial chapter rule */
+.editorial-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(230, 183, 75, 0.28) 32%,
+    rgba(206, 103, 230, 0.34) 50%,
+    rgba(230, 183, 75, 0.28) 68%,
+    transparent 100%
+  );
+}
+
+/* Shimmering sovereign gold + pearl lilac headline gradient */
+.text-orchid-gold-gradient {
+  background: linear-gradient(
+    112deg,
+    #faf5fd 0%,
+    #f1d4fa 28%,
+    #fae2a2 56%,
+    #e6b74b 78%,
+    #f3d6fc 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hairline metallic gold & amethyst framing */
+.royal-frame-border {
+  position: relative;
+}
+
+.royal-frame-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(250, 226, 162, 0.62),
+    rgba(176, 52, 203, 0.42),
+    rgba(230, 183, 75, 0.2),
+    rgba(206, 103, 230, 0.58)
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Warm natural candle flicker */
+@keyframes candleFlicker {
+  0%,
+  100% {
+    transform: scale(1) skewX(0deg);
+    opacity: 0.96;
+  }
+  25% {
+    transform: scale(1.05, 0.97) skewX(-1.8deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.96, 1.07) skewX(2deg);
+    opacity: 0.93;
+  }
+  75% {
+    transform: scale(1.03, 0.98) skewX(-1.2deg);
+    opacity: 1;
+  }
+}
+
+.animate-candle-flame {
+  transform-origin: center bottom;
+  animation: candleFlicker 2.1s ease-in-out infinite;
+}
+
+/* Delicate butterfly wing motion */
+@keyframes wingFlapLeft {
+  0%,
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  50% {
+    transform: scaleX(0.36) rotate(-7deg);
+  }
+}
+
+@keyframes wingFlapRight {
+  0%,
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  50% {
+    transform: scaleX(0.36) rotate(7deg);
+  }
+}
+
+.wing-left {
+  transform-origin: right center;
+  animation: wingFlapLeft 0.6s ease-in-out infinite;
+}
+
+.wing-right {
+  transform-origin: left center;
+  animation: wingFlapRight 0.6s ease-in-out infinite;
+}
+
+/* Silk light sweep across primary CTA */
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  50%,
+  100% {
+    transform: translateX(250%) skewX(-22deg);
+  }
+}
+
+.btn-sheen::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 248, 224, 0.36),
+    transparent
+  );
+  animation: sheenSweep 4.4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
