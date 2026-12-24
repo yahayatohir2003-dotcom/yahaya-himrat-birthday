@@ -1,0 +1,21 @@
+{
+  "name": "Happy Birthday, Yahaya Himrat ❤️",
+  "short_name": "YH",
+  "description": "A special little world was created just for you. Open your birthday surprise.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09040E",
+  "theme_color": "#09040E",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

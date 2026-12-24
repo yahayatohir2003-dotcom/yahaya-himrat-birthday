@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="38%" cy="28%" r="76%">
+      <stop offset="0%" stop-color="#8E1CA8" />
+      <stop offset="52%" stop-color="#3A084A" />
+      <stop offset="100%" stop-color="#09040E" />
+    </radialGradient>
+    <linearGradient id="goldRim" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2C6" />
+      <stop offset="42%" stop-color="#E6B74B" />
+      <stop offset="76%" stop-color="#FAE2A2" />
+      <stop offset="100%" stop-color="#B07B18" />
+    </linearGradient>
+    <linearGradient id="goldText" x1="28" y1="34" x2="100" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7DC" />
+      <stop offset="48%" stop-color="#FAE2A2" />
+      <stop offset="100%" stop-color="#DCA534" />
+    </linearGradient>
+  </defs>
+
+  <!-- Royal Obsidian-Amethyst Medallion -->
+  <rect x="4" y="4" width="120" height="120" rx="34" fill="url(#bgGlow)" />
+
+  <!-- Outer 22k Sovereign Gold Frame -->
+  <rect x="6" y="6" width="116" height="116" rx="32" stroke="url(#goldRim)" stroke-width="5" />
+
+  <!-- Subtle Inner Hairline Ring -->
+  <rect x="14" y="14" width="100" height="100" rx="25" stroke="#FAE2A2" stroke-opacity="0.34" stroke-width="1.6" />
+
+  <!-- Delicate Top & Bottom Gold Diamond Accents -->
+  <circle cx="64" cy="21" r="2.6" fill="#FAE2A2" opacity="0.88" />
+  <circle cx="64" cy="107" r="2.6" fill="#FAE2A2" opacity="0.88" />
+
+  <!-- Bold, Optically Balanced YH Monogram -->
+  <text
+    x="64"
+    y="81"
+    text-anchor="middle"
+    fill="url(#goldText)"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="54"
+    font-weight="700"
+    letter-spacing="-1.5"
+  >YH</text>
+</svg>
